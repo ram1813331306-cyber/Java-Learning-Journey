@@ -1,0 +1,21 @@
+// Question: Attempt to identify composite numbers up to 100
+// Concept and example: A composite has more than two positive divisors; example: 9.
+// Review note: Break exits after the first divisor check.
+
+public class CompositeNumberAttempt {
+    public static void main(String[] args) {
+        // Repeat the following block for the specified range.
+        for(int j=1 ; j<=100; j++ ){
+            // Repeat the following block for the specified range.
+            for(int i=2; i<=j-1; i++){
+                // Check the condition before executing this branch.
+                if(j%i==0){
+                    System.out.println("Composite");
+                    }
+                break;
+
+            }
+            }
+
+        }
+    }

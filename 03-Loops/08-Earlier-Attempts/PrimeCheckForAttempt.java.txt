@@ -1,0 +1,32 @@
+// Question: Attempt to check primality with a for loop
+// Concept and example: A prime has exactly two positive divisors; example: 7.
+// Review note: Starting divisor at 1 makes the test incorrect.
+
+import java.util.*;
+public class PrimeCheckForAttempt {
+    public static void main (String[]args){
+        // Read input from the console.
+        Scanner sc= new Scanner(System.in);
+        int n = sc.nextInt();
+        int count=0;
+        // Repeat the following block for the specified range.
+        for(int i=1;i<=n-1;i++){
+            // Check the condition before executing this branch.
+            if(n%i==0){
+
+            count+=1;
+            break;
+            }
+            }
+            // Check the condition before executing this branch.
+            if(count==0){
+                System.out.println("PRIME");
+
+            }
+            else{
+                System.out.println("NOT PRIME");
+            }
+
+        }
+
+    }

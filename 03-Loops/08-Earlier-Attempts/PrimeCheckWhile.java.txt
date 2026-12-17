@@ -1,0 +1,39 @@
+// Question: Check whether a number is prime
+// Concept and example: A prime has exactly two positive divisors; example: 7.
+// Review note: Check n <= 1 separately.
+
+import java.util.*;
+public class PrimeCheckWhile {
+    public static void main (String[] args ){
+
+        // Read input from the console.
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+
+        int count=0;
+
+        int i=2;
+        // Continue while the loop condition remains true.
+        while(i<n){
+            // Check the condition before executing this branch.
+            if(n%i==0){
+
+            count+=1;
+            break;
+            }
+            i++;
+
+            }
+
+            // Check the condition before executing this branch.
+            if(count==0){
+                System.out.println("PRIME");
+
+            }
+            else{
+                System.out.println("NOT PRIME");
+            }
+
+        }
+
+    }

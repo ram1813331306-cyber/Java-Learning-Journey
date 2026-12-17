@@ -1,0 +1,21 @@
+// Question: Practice counting loop iterations
+// Concept and example: A counter increases once per iteration.
+// Review note: Original condition i>=n can cause a nonterminating loop for n<=1.
+
+import java.util.Scanner;
+public class LoopCounterAttempt {
+    public static void main(String[] args) {
+        // Read input from the console.
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count=0;
+        // Repeat the following block for the specified range.
+        for(int i=1;i>=n;i++){
+
+                count++;
+            }
+            System.out.println(count);
+
+        }
+
+}

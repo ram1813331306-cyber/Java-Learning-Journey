@@ -1,0 +1,45 @@
+// Question: Attempt to print a hollow triangle
+// Concept and example: A hollow triangle prints edges and a base.
+// Review note: Original spacing loop has no increment and can hang.
+
+public class HollowTriangleAttempt {
+
+    public static void main(String[] args) {
+        int maxRow = 5;
+
+        // Repeat the following block for the specified range.
+        for(int row=1;row<= maxRow;row++){
+            // Repeat the following block for the specified range.
+            for(int space = 1;space<=maxRow-row;space++){
+            System.out.print(" ");
+
+            }
+
+            // Check the condition before executing this branch.
+            if(row==1||  row==2*maxRow-1){
+                System.out.print("*");
+
+            }
+            else if(row == maxRow){
+                // Repeat the following block for the specified range.
+                for(int j = 1;j<=4*maxRow-2*row-3;j++){
+                    System.out.print("*");
+
+                }
+            }
+                else{
+                    System.out.print("*");
+                    // Repeat the following block for the specified range.
+                    for (int space = 1; space <= 2*row-3; space++) {
+                        System.out.print(" ");
+
+                    }
+                    System.out.print("*");
+
+                }
+                    System.out.println();
+
+        }
+
+    }
+}

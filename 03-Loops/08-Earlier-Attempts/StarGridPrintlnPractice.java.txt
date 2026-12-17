@@ -1,0 +1,18 @@
+// Question: Practice nested loops for a star grid
+// Concept and example: println starts a new line; print stays on the same line.
+// Review note: Original prints each star on its own line.
+
+public class StarGridPrintlnPractice {
+    public static void main(String[]args){
+        int n=5;
+        // Repeat the following block for the specified range.
+        for(int i=1;i<=n;i++){
+            // Repeat the following block for the specified range.
+            for(int j=1;j<=n;j++){
+            System.out.println("*");
+            }
+
+            System.out.println();
+        }
+        }
+    }

@@ -1,0 +1,29 @@
+// Question: Sum digits and apply divisibility-based transformations
+// Concept and example: Digit sum adds all digits; example: 123 gives 6.
+// Review note: Original consumes n during digit extraction and does not print final transformation.
+
+import java.util.Scanner;
+
+public class DigitSumTransformationAttempt {
+    public static void main (String[] args){
+	    // Read input from the console.
+	    Scanner sc = new Scanner (System.in);
+	    int n = sc.nextInt();
+        int previous=0;
+        int count=0;
+        // Repeat the following block for the specified range.
+        for(int i=0;i<n;i++){
+            int ps=sc.nextInt();
+            // Check the condition before executing this branch.
+            if(ps>=5 && ps>previous){
+
+                    count++;
+                }
+
+                previous=ps;
+
+            }
+            System.out.println(count);
+
+        }
+    }

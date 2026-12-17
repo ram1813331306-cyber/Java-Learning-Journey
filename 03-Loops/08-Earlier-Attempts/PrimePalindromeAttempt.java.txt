@@ -1,0 +1,35 @@
+// Question: Attempt to print prime palindromes from 1 to 1000
+// Concept and example: A prime palindrome is prime and reads the same backward; example: 131.
+// Review note: Original does not compute the reverse and does not reset the prime flag.
+
+// PrimePalindromeAttempt palimdrone
+public class PrimePalindromeAttempt {
+    public static void main(String[] args) {
+
+        boolean isPrime = true;
+        // Repeat the following block for the specified range.
+        for(int i=1;i<=1000;i++){
+            int reverse=0;
+
+        // Repeat the following block for the specified range.
+        for(int j=2;j<=Math.sqrt(reverse); j++){
+            // Check the condition before executing this branch.
+            if(reverse%j==0){
+                isPrime = false;
+                break;
+            }
+
+        }
+        // Check the condition before executing this branch.
+        if(i==1){
+            isPrime=false;
+
+        }
+        // Check the condition before executing this branch.
+        if(isPrime ){
+            System.out.println(i+"0");
+        }
+    }
+    }
+
+}
